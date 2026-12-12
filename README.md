@@ -41,7 +41,3 @@ jupyter lab
 ```
 
 </details>
-
-## License
-
-Project code is available under the [MIT License](LICENSE). Dataset and third-party artifact terms may differ and remain applicable.
