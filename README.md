@@ -1,66 +1,47 @@
-# Credit-Risk-Modelling
+# Credit Risk Modelling
 
-![credit risk](https://user-images.githubusercontent.com/81983943/183702845-0f030d81-6e16-4176-bd16-765a970c81c0.png)
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange?logo=jupyter&logoColor=white)](https://jupyter.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## Features I used 
+A notebook-led credit risk project covering loan-data preparation, probability-of-default modelling, exposure and loss estimation, model validation, and scorecard development.
 
-grade------> Grade of employment
+## Contents
 
-home_ownership-----> Type of ownership of house
+<details open>
+<summary>Explore the notebooks and data</summary>
 
-addr_state-------> Address of house state
+| File | Description |
+| --- | --- |
+| [`preprocessing.ipynb`](preprocessing.ipynb) | Data preparation and feature engineering. |
+| [`PD Model Estimation.ipynb`](PD%20Model%20Estimation.ipynb) | Probability of default (PD) estimation. |
+| [`LGD Model.ipynb`](LGD%20Model.ipynb) | Loss given default (LGD) modelling. |
+| [`EAD Model.ipynb`](EAD%20Model.ipynb) | Exposure at default (EAD) modelling. |
+| [`Expected Loss.ipynb`](Expected%20Loss.ipynb) | Expected-loss analysis. |
+| [`PD model validation and Score Card.ipynb`](PD%20model%20validation%20and%20Score%20Card.ipynb) | PD model validation and scorecard workflow. The existing project describes a score range of 350–850 and conversion between default probability and score. |
+| [`Data/`](Data/) | Project datasets and scorecard-related files. |
+| [`Pickle Files/`](Pickle%20Files/) | Serialized project artifacts. |
 
-verification_status------> status of verification of documents
+</details>
 
-purpose --------> Purpose for which took loan
+## Getting started
 
-initial_list_status ---------> initially default or not 
+1. Clone the repository and launch JupyterLab or Jupyter Notebook from its root.
+2. Start with `preprocessing.ipynb`, then follow the modelling notebooks relevant to your analysis.
+3. Install the Python packages imported by a notebook in your environment before running its cells.
 
-term -------> 36-month or 60-month period
+Some input files are sizable. Review the data files and their source terms before redistribution. Model outputs are educational examples and should not be used as the sole basis for lending or other consequential decisions.
 
-emp_length -------> Duration of employment
+<details>
+<summary>Suggested environment setup</summary>
 
-mths_since_issue_d -------> 
+```bash
+python -m venv .venv
+# Activate the environment, then install Jupyter and the packages imported by the notebooks.
+python -m pip install jupyter
+jupyter lab
+```
 
-int_rate --------->  Loan interset rate
+</details>
 
-mths_since_earliest_cr_line
+## License
 
-delinq_2yrs
-
-inq_last_6mths
-
-open_acc
-
-pub_rec
-
-total_acc
-
-acc_now_delinq
-
-total_rev_hi_lim
-
-annual_inc
-
-dti
-
-mths_since_last_delinq
-
-mths_since_last_record
-
-Loan Status --------> Status of loan Default or not
-
-![credit](https://user-images.githubusercontent.com/81983943/183705717-8f383285-b1cf-4033-b170-880031cf69bf.png)
-
-
-Made a scorecard and keep min score as 350 and max score as 850 ( According to forbes)
-Made a model which can change probability of Default to Credit Score and Credit Score to probability of Default.
-
-# Score Card
-
-![ss1](https://user-images.githubusercontent.com/81983943/184496041-e1c06588-b783-448b-8d85-d23f2ab9edd1.png)
-![ss2](https://user-images.githubusercontent.com/81983943/184496045-4c743164-bb76-49d8-a403-b38c04cdd232.png)
-![ss3](https://user-images.githubusercontent.com/81983943/184496046-b13baf7e-07d5-42a9-87bb-6cf0e9aa5ef3.png)
-![ss-4](https://user-images.githubusercontent.com/81983943/184496049-71af6517-c6ab-485a-8354-351a031394fd.png)
-
-
+Project code is available under the [MIT License](LICENSE). Dataset and third-party artifact terms may differ and remain applicable.
